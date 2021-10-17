@@ -1,3 +1,4 @@
+[InstantReplay](https://github.com/Ben-D-Anderson/InstantReplay/wiki)
 + [Encountering Issues](#encountering-issues)
 + [Installation](#installation)
 + [Usage](#usage)
