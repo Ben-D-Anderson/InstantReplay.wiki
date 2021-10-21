@@ -1,4 +1,4 @@
-# Example Commands
+# Example commands
 
 Starting a replay with a 5 block radius, from 10 seconds ago:
 ```
@@ -46,14 +46,14 @@ See more information on permissions below:
 
 <br>
 
-# List Commands
+# List commands
 
 If a player has the base replay permission, they will be able to view their allowed commands using `/replay help`. This
 help message is also configurable in config as `invalid-argument`.
 
 <br>
 
-# Starting A Replay
+# Starting a replay
 
 If a player has the base replay permission, they can start a replay with the command `/replay start <radius> <time>`
 where `<radius>` is the block radius around them where the events unfolded and `<time>` is how long ago they wish to
@@ -71,7 +71,7 @@ chosen as the speed then the replay would run at 2x speed.
 
 <br>
 
-# Changing Replay Speed
+# Changing replay speed
 
 You can dynamically change the speed of a running (or paused) replay using the command `/replay speed <speed>`
 where `<speed>` is an integer (whole number).
@@ -81,7 +81,7 @@ replay would run at 1x speed (half of the starting speed).
 
 <br>
 
-# Pausing A Replay
+# Pausing a replay
 
 Whilst a user is playing/watching a replay, the can pause it using the command `/replay pause`. This pauses the replay
 at its current point and stops rendering the events to the player.
@@ -91,7 +91,7 @@ events. The progress of the replay will not be lost. See also [resuming a replay
 
 <br>
 
-# Resuming A Replay
+# Resuming a replay
 
 Whilst a user is playing/watching a replay and has paused it, they can resume the replay using the
 command `/replay resume`. This resumes the replay from the point it was paused at and begins rendering events again. See
@@ -99,7 +99,7 @@ also [pausing a replay](#pausing-a-replay).
 
 <br>
 
-# Replay Timestamps
+# Replay timestamps
 
 If a player has the base replay permission, they can get the current timestamp
 in [Unix Epoch seconds](https://www.unixtimestamp.com/) at any time using the command `/replay timestamp`.
@@ -151,7 +151,7 @@ It is also worth noting that the timezone is used to retrieve the current date i
 
 <br>
 
-# Reloading Configuration Files
+# Reloading configuration files
 
 If a player has the configuration reload permission (usually defined in the configuration file
 at `settings.replay-reload-permission`), they can reload the configuration file used by the plugin. This simply means
@@ -162,7 +162,7 @@ most of them won't be affected by reloading the configuration file - instead the
 
 <br>
 
-# Clearing Logs
+# Clearing logs
 
 If a player has the permission to clear event logs (usually defined in the configuration file
 at `settings.replay-clearlogs-permission`), they can permanently delete all event logs stored in the MySQL database for
