@@ -1,15 +1,34 @@
-- [Permissions](#permissions)
-- [View commands](#view-commands)
-- [Starting a replay](#starting-a-replay)
-- [Changing replay speed](#changing-replay-speed)
-- [Pausing a replay](#pausing-a-replay)
-- [Resuming a replay](#resuming-a-replay)
-- [Replay timestamps](#replay-timestamps)
-    - [Parsing a date-time](#parsing-a-date-time)
-    - [Parsing a time](#parsing-a-time)
-    - [Parsing with timezones](#parsing-with-timezones)
-- [Reloading configuration files](#reloading-configuration-files)
-- [Clearing logs](#clearing-logs)
+# Example Uses
+
+Starting a replay with a 5 block radius, from 10 seconds ago:
+```
+/replay start 5 10s
+```
+
+Starting a replay with a 6 block radius, from 15 minutes ago, with a 3x speed:
+```
+/replay start 6 15m 3
+```
+
+Pausing a replay:
+```
+/replay pause
+```
+
+Resuming a replay:
+```
+/replay resume
+```
+
+Stopping a replay:
+```
+/replay stop
+```
+
+Getting the current timestamp:
+```
+/replay timestamp
+```
 
 <br>
 
