@@ -1,7 +1,6 @@
 - [Home](https://github.com/Ben-D-Anderson/InstantReplay/wiki)
 - [Installation](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Installation)
 - [Usage](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage)
-  - [Example Commands](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#example-commands)
   - [Permissions](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#permissions)
   - [List Commands](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#list-commands)
   - [Starting a replay](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#starting-a-replay)
