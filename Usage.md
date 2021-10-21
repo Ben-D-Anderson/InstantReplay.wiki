@@ -1,37 +1,3 @@
-# Example commands
-
-Starting a replay with a 5 block radius, from 10 seconds ago:
-```
-/replay start 5 10s
-```
-
-Starting a replay with a 6 block radius, from 15 minutes ago, with a 3x speed:
-```
-/replay start 6 15m 3
-```
-
-Pausing a replay:
-```
-/replay pause
-```
-
-Resuming a replay:
-```
-/replay resume
-```
-
-Stopping a replay:
-```
-/replay stop
-```
-
-Getting the current timestamp:
-```
-/replay timestamp
-```
-
-<br>
-
 # Permissions
 
 Any player attempting to use the plugin should have the required permissions given by your permission manager of choice.
