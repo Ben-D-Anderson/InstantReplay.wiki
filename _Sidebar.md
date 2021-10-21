@@ -1,1 +1,1 @@
-[Installation](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Installation)
+## [Installation](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Installation)
