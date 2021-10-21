@@ -173,3 +173,22 @@ This setting is the permission for the `/replay clearlogs` command.
 
 The default value for this setting is `instantreplay.clearlogs`, changing the value is up to preference or to make it
 work with your current permission plugin.
+
+<br>
+
+# Messages
+
+- [plugin-prefix](#plugin-prefix)
+- [no-permission](#no-permission)
+
+<br>
+
+#### plugin-prefix
+
+Prepended to the start of every message that InstantReplay sends to a user (only when the `use-plugin-prefix` setting
+is `true`). If the `use-plugin-prefix` setting is `false`, this value will be ignored.
+
+#### no-permission
+
+Message sent to a user who tries to execute a command belonging to InstantReplay when they don't have permission to do
+so.
