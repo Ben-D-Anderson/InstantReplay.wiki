@@ -1,10 +1,10 @@
-# Contributing
+## Contributing
 
 ...
 
 
 <br>
 
-# Environment
+## Environment
 
 ...
