@@ -13,7 +13,7 @@
 
 <br>
 
-### Permissions
+## Permissions
 
 Any player attempting to use the plugin should have the required permissions given by your permission manager of choice.
 The permissions can be found in the configuration file under `settings` with the base permission being set
@@ -25,12 +25,12 @@ See more information on permissions below:
 - [Clearlogs permission](#replay-clearlogs-permission-string)
 - [Reload permission](#replay-reload-permission-string)
 
-### View commands
+## View commands
 
 If a player has the base replay permission, they will be able to view their allowed commands using `/replay help`. This
 help message is also configurable in config as `invalid-argument`.
 
-### Starting a replay
+## Starting a replay
 
 If a player has the base replay permission, they can start a replay with the command `/replay start <radius> <time>`
 where `<radius>` is the block radius around them where the events unfolded and `<time>` is how long ago they wish to
@@ -46,7 +46,7 @@ A speed argument may also be optionally passed to the command with the format `/
 where `[speed]` is an integer (whole number). The default speed is `1` (meaning 1x speed). For example, if `2` was
 chosen as the speed then the replay run at 2x speed.
 
-### Changing replay speed
+## Changing replay speed
 
 You can dynamically change the speed of a running (or paused) replay using the command `/replay speed <speed>`
 where `<speed>` is an integer (whole number).
@@ -54,7 +54,7 @@ where `<speed>` is an integer (whole number).
 For example, if the replay started with a speed of `2` (2x speed) and you ran the command `/replay speed 1` then the
 replay would run at 1x speed (half of the starting speed).
 
-### Pausing a replay
+## Pausing a replay
 
 Whilst a user is playing/watching a replay, the can pause it using the command `/replay pause`. This pauses the replay
 at its current point and stops rendering the events to the player.
@@ -62,13 +62,13 @@ at its current point and stops rendering the events to the player.
 Pausing a replay does not hide the NPCs or block changes that the viewer can currently see, it merely stops rendering
 events. The progress of the replay will not be lost. See also [resuming a replay](#resuming-a-replay).
 
-### Resuming a replay
+## Resuming a replay
 
 Whilst a user is playing/watching a replay and has paused it, they can resume the replay using the
 command `/replay resume`. This resumes the replay from the point it was paused at and begins rendering events again. See
 also [pausing a replay](#pausing-a-replay).
 
-### Replay timestamps
+## Replay timestamps
 
 If a player has the base replay permission, they can get the current timestamp
 in [Unix Epoch seconds](https://www.unixtimestamp.com/) at any time using the command `/replay timestamp`.
@@ -78,7 +78,7 @@ Command use cases:
 - If the player is currently viewing a replay, it will return the current timestamp in the replay.
 - If the player is not viewing a replay, then it will return the current timestamp - not the timestamp in a replay.
 
-#### Parsing timestamps with a date-time
+### Parsing a date-time
 
 A player can also parse a specified date-time into a timestamp by adding the formatted date-time as an additional
 argument to the command. This makes the command `/replay timestamp [datetime]` where `[datetime]` is the date and time
@@ -91,7 +91,7 @@ date-time format, with date and time being seperated by a forward-slash. An exam
 `/replay timestamp 2021/10/23-18:54:00` - this represents the 23rd of October 2021, at the time 18:54 (54 minutes past
 6pm).
 
-#### Parsing timestamps with a time
+### Parsing a time
 
 A player can also parse a specified time into a timestamp by adding the formatted time as an additional argument to the
 command. This makes the command `/replay timestamp [time]` where `[time]` is the time to parse into a timestamp in the
@@ -105,7 +105,7 @@ The default value of the `timestamp-converter-format-time` setting in the config
 in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) extended time format. An example of using the default format
 would be `/replay timestamp 18:54:00` - this represents the current day, at the time 18:54 (54 minutes past 6pm).
 
-#### Parsing timestamps with timezones
+### Parsing with a timezones
 
 A player can also provide a timezone when specifying a date-time or time to parse. This is ideal when a player in a
 different timezone reports an event to the server admin and the admin must view the replay using the provided time and
@@ -118,7 +118,7 @@ example (`GMT-8` or `GMT-08:00`) and (`GMT+2` or `GMT+02:00`).
 
 It is also worth noting that the timezone is used to retrieve the current date if only a time was specified.
 
-### Reloading configuration files
+## Reloading configuration files
 
 If a player has the configuration reload permission (usually defined in the configuration file
 at `settings.replay-reload-permission`), they can reload the configuration file used by the plugin. This simply means
@@ -127,7 +127,7 @@ the plugin refreshes the values it uses from the configuration file for things s
 It is only recommended using the `/replay reload` command to reload messages in the configuration file. For settings,
 most of them won't be affected by reloading the configuration file - instead the server should be restarted.
 
-### Clearing logs
+## Clearing logs
 
 If a player has the permission to clear event logs (usually defined in the configuration file
 at `settings.replay-clearlogs-permission`), they can permanently delete all event logs stored in the MySQL database for
