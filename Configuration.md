@@ -1,4 +1,4 @@
-# MySQL
+## MySQL
 
 As mentioned in the [installation instructions](#installation), you must configure the MySQL database to be used by
 InstantReplay in the `mysql` section of the configuration file. However, this database **should not** be used for
@@ -22,7 +22,7 @@ database `instantreplay_1` and another InstantReplay instance could use database
 
 <br>
 
-# Settings
+## Settings
 
 Before changing the settings, please keep in mind that the default values will be perfectly suitable for most use-cases.
 
@@ -176,7 +176,7 @@ work with your current permission plugin.
 
 <br>
 
-# Messages
+## Messages
 
 - [plugin-prefix](#plugin-prefix)
 - [no-permission](#no-permission)
