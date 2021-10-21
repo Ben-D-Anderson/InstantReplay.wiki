@@ -20,5 +20,5 @@
         port: 3306
       ```
 
-7. Save the changes to the configuration file and restart the Minecraft server. The plugin should now be installed and
+6. Save the changes to the configuration file and restart the Minecraft server. The plugin should now be installed and
    functional.
