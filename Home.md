@@ -1,4 +1,6 @@
-InstantRelay is a Minecraft plugin for Spigot versions 1.8 to 1.17 (inclusive) which allows Minecraft server admins to
-review events by re-watching them.
+### Welcome To The InstantReplay Wiki!
 
-Check out the wiki contents panel on the right!
+If at any point you encounter issues with InstantReplay, open
+a [support request](https://github.com/Ben-D-Anderson/InstantReplay/issues/new?assignees=Ben-D-Anderson&labels=support&template=support-request.md&title=)
+under the [issues tab](https://github.com/Ben-D-Anderson/InstantReplay/issues) and I'll be happy to help.
+You should receive a response within 24 hours of opening the support request.
