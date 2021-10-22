@@ -30,6 +30,7 @@ start the replay from. The `<time>` argument supports four formats:
 - `{NUMBER}h` - number of hours ago
 - `{NUMBER}t` - a timestamp where `{NUMBER}` is either the seconds or milliseconds since
   [Unix Epoch](https://www.unixtimestamp.com/). See also [replay timestamps](#replay-timestamps).
+- `{TIME/DATETIME}` - a time or datetime that follows a parse-able format as described in [parsing a time](#parsing-a-time). Please note that timezones are not supported - the server's default timestamp will be used. If you wish to use a time/datetime with a specific timezone then you should first parse the time/datetime with the command `/replay timezone {TIME/DATETIME}` and start a replay with the resulting timestamp.
 
 A speed argument may also be optionally passed to the command with the format `/replay start <radius> <time> [speed]`
 where `[speed]` is an integer (whole number). The default speed is `1` (meaning 1x speed). For example, if `2` was
@@ -84,7 +85,7 @@ setting.
 
 The default value of the `timestamp-converter-format-datetime` setting in the configuration file
 is `yyyy-MM-dd/HH:mm:ss`. The date and time are in the [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) extended
-date-time format, with date and time being seperated by a forward-slash. An example of using the default format would be
+date-time format, with date and time being separated by a forward-slash. An example of using the default format would be
 `/replay timestamp 2021/10/23-18:54:00` - this represents the 23rd of October 2021, at the time 18:54 (54 minutes past
 6pm).
 
