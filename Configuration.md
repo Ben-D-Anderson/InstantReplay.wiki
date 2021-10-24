@@ -178,17 +178,4 @@ work with your current permission plugin.
 
 ## Messages
 
-- [plugin-prefix](#plugin-prefix)
-- [no-permission](#no-permission)
-
-<br>
-
-#### plugin-prefix
-
-Prepended to the start of every message that InstantReplay sends to a user (only when the `use-plugin-prefix` setting
-is `true`). If the `use-plugin-prefix` setting is `false`, this value will be ignored.
-
-#### no-permission
-
-Message sent to a user who tries to execute a command belonging to InstantReplay when they don't have permission to do
-so.
+Messages may be added to the wiki at a later date - at the current stage of the project they change fairly often and are fairly self-explanatory.
