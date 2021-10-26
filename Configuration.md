@@ -29,6 +29,7 @@ Before changing the settings, please keep in mind that the default values will b
 - [use-plugin-prefix](#use-plugin-prefix-boolean)
 - [seconds-per-timestamp-output](#seconds-per-timestamp-output-integer)
 - [ignore-y-radius](#ignore-y-radius-boolean)
+- [spectator-gamemode](#spectator-gamemode-boolean)
 - [seconds-per-player-move-log](#seconds-per-player-move-log-double)
 - [seconds-per-player-inventory-log](#seconds-per-player-inventory-log-double)
 - [hours-until-logs-deleted](#hours-until-logs-deleted-integer)
