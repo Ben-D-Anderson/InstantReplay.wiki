@@ -68,6 +68,12 @@ location 5 seconds ago.
 - If `ignore-y-radius` is `true`, then the block placement event will be included in the replay as the location of the
   block on the y-axis is irrelevant.
 
+#### spectator-gamemode (boolean)
+
+When starting a replay, the player who started the replay will enter spectator gamemode if this configuration value is `true`. Once the replay has finished, the player will be returned to their original gamemode.
+
+The recommended value for this settings is `true` as it will stop the replay viewer getting stuck on 'ghost blocks' which aren't visible in the replay.
+
 #### seconds-per-player-move-log (double)
 
 Determines how often the current locations of all the players on the server are saved. Please note that there are some
