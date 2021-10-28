@@ -1,14 +1,25 @@
 ## Contributing
 
-One of the most useful things somebody can do to help this project grow or contribute to it is to test all its features on different Minecraft server versions. [Here](https://github.com/Ben-D-Anderson/spigot-dev-env) is a handy tool to help you build Minecraft servers for all versions which the plugin aims to support (1.8-1.17) - this tool also provides handy scripts to deploy the plugin to all server versions at the same time.
+All contributors should read, understand and respect the [contributor's code of conduct](https://github.com/Ben-D-Anderson/InstantReplay/blob/master/CODE_OF_CONDUCT.md).
 
-However, if you wish to contribute code towards the project then please make sure to follow these steps:
-1. Read, understand and respect the [contributor's code of conduct](https://github.com/Ben-D-Anderson/InstantReplay/blob/master/CODE_OF_CONDUCT.md).
-2. Build your local [development environment](#environment).
-3. If you wish to work on large changes to the project, please open an issue first to discuss the changes.
+#### How can you contribute?
+- Test InstantReplay on different Minecraft versions and [open an issue](https://github.com/Ben-D-Anderson/InstantReplay/issues/new/choose) to report any bugs you find.
+- Work on small fixes to InstantReplay and [create a pull request](https://github.com/Ben-D-Anderson/InstantReplay/compare).
+- Propose changes to InstantReplay by [opening an issue](https://github.com/Ben-D-Anderson/InstantReplay/issues/new/choose).
+- Propose large changes to InstantReplay by first [opening an issue](https://github.com/Ben-D-Anderson/InstantReplay/issues/new/choose) to discuss the changes, once you receive the go-ahead you can make the changes and [create a pull request](https://github.com/Ben-D-Anderson/InstantReplay/compare).
+
+I ask that you test any changes you have made to InstantReplay before creating a pull request.
 
 <br>
 
-## Environment
+## Testing Environment
+
+InstantReplay is designed to be compatible with all Minecraft versions greater than or equal to `1.8`. In order to achieve this, there are a few version-specific components in InstantReplay. To properly test these version-specific components, it is ideal to use a testing environment which has many different Minecraft server versions.
+
+I have written some scripts which can help you easily create and manage Minecraft servers of all versions that InstantReplay aims to support - these can be found in my [spigot-dev-env repository](https://github.com/Ben-D-Anderson/spigot-dev-env).
+
+<br>
+
+## Development Environment
 
 ...
