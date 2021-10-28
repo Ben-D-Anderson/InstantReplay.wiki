@@ -16,4 +16,5 @@
   - [Messages](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Configuration#messages)
 - [Development](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Development)
   - [Contributing](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Development#contributing)
-  - [Environment](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Development#environment)
+  - [Testing Environment](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Development#testing-environment)
+  - [Development Environment](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Development#development-environment)
