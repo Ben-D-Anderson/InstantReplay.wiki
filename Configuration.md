@@ -2,8 +2,7 @@
 
 As mentioned in the [installation instructions](#installation), you must configure the MySQL database to be used by
 InstantReplay in the `mysql` section of the configuration file. However, this database **should not** be used for
-different InstantReplay instances across multiple servers - support for this may be added in the future, but currently
-it will cause unexpected behavior.
+different InstantReplay instances across multiple servers.
 
 An example mysql configuration is shown below:
 
