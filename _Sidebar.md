@@ -7,6 +7,7 @@
   - [Pausing a replay](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#pausing-a-replay)
   - [Resuming a replay](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#resuming-a-replay)
   - [Changing replay speed](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#changing-replay-speed)
+  - [Skipping a replay](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#skipping-a-replay)
   - [Replay timestamps](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#replay-timestamps)
   - [Reloading configuration files](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#reloading-configuration-files)
   - [Clearing logs](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Usage#clearing-logs)
