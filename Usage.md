@@ -48,6 +48,16 @@ replay would run at 1x speed (half of the starting speed).
 
 <br>
 
+## Skipping a replay
+
+You can skip an amount of time of a running (or paused) replay using the command `/replay skip <time>`
+where `<time>` is in one of the following formats:
+
+- `{NUMBER}s` - number of seconds to skip
+- `{NUMBER}m` - number of minutes to skip
+
+<br>
+
 ## Pausing a replay
 
 Whilst a user is playing/watching a replay, the can pause it using the command `/replay pause`. This pauses the replay
