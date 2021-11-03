@@ -38,6 +38,24 @@ chosen as the speed then the replay would run at 2x speed.
 
 <br>
 
+## Pausing a replay
+
+Whilst a user is playing/watching a replay, the can pause it using the command `/replay pause`. This pauses the replay
+at its current point and stops rendering the events to the player.
+
+Pausing a replay does not hide the NPCs or block changes that the viewer can currently see, it merely stops rendering
+events. The progress of the replay will not be lost. See also [resuming a replay](#resuming-a-replay).
+
+<br>
+
+## Resuming a replay
+
+Whilst a user is playing/watching a replay and has paused it, they can resume the replay using the
+command `/replay resume`. This resumes the replay from the point it was paused at and begins rendering events again. See
+also [pausing a replay](#pausing-a-replay).
+
+<br>
+
 ## Changing replay speed
 
 You can dynamically change the speed of a running (or paused) replay using the command `/replay speed <speed>`
@@ -55,24 +73,6 @@ where `<time>` is in one of the following formats:
 
 - `{NUMBER}s` - number of seconds to skip
 - `{NUMBER}m` - number of minutes to skip
-
-<br>
-
-## Pausing a replay
-
-Whilst a user is playing/watching a replay, the can pause it using the command `/replay pause`. This pauses the replay
-at its current point and stops rendering the events to the player.
-
-Pausing a replay does not hide the NPCs or block changes that the viewer can currently see, it merely stops rendering
-events. The progress of the replay will not be lost. See also [resuming a replay](#resuming-a-replay).
-
-<br>
-
-## Resuming a replay
-
-Whilst a user is playing/watching a replay and has paused it, they can resume the replay using the
-command `/replay resume`. This resumes the replay from the point it was paused at and begins rendering events again. See
-also [pausing a replay](#pausing-a-replay).
 
 <br>
 
