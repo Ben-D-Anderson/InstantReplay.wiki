@@ -6,9 +6,9 @@ at `settings.replay-permission`.
 
 See more information on permissions below:
 
-- [Base permission](#replay-permission-string)
-- [Clearlogs permission](#replay-clearlogs-permission-string)
-- [Reload permission](#replay-reload-permission-string)
+- [Base permission](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Configuration#replay-permission-string)
+- [Clearlogs permission](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Configuration#replay-clearlogs-permission-string)
+- [Reload permission](https://github.com/Ben-D-Anderson/InstantReplay/wiki/Configuration#replay-reload-permission-string)
 
 <br>
 
